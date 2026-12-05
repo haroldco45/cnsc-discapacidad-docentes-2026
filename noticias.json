@@ -1,12 +1,18 @@
 {
- "actualizado": "2026-12-03T13:57-05:00",
- "hash": "f364a70a2f6842f82b619d1a24f4d4e123fa4e14",
+ "actualizado": "2026-12-05T04:35-05:00",
+ "hash": "e2b163e5e49e3d06b9cc32e35b9d11d8358aef0e",
  "noticias": [
   {
    "titulo": "Concurso docente 2026: abiertas las inscripciones para las vacantes reservadas a personas con discapacidad",
    "fuente": "IFM Noticias",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0lEcUJxc1J2NDUyQ1JXSlZ6LURvRXhiOElhRDF4ZUswU3NDVlVkNjg4XzVrU2hoMTlwWDJsbWM1YXpYSXBwT0JnLWI1czYwM0dKelZnSW1wOTB3WHVEbVFnQXc1c1VIenM4U19yRDk3ak8tX1ozUVVsQ2FfeVJtbzVyck9FODFUSUhsUEtNdzA3RE1URzE0TVRLaHV6OE1jSDJJRjlIVk5teUcwS2VQWUF0S0dCdw?oc=5",
    "fecha": "2026-11-28T10:34:09-05:00"
+  },
+  {
+   "titulo": "MinEducación cambia el concurso docente: el Saber Pro sale de los criterios obligatorios y entra la experiencia rural",
+   "fuente": "Mas Colombia",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZkg4dFY1Y3lRRGVmaTFwUlVITjV0R3RqNEtnTTlMZEJSalBtUGh4U25HdVEzaVN1aXZNdlpEZG5JejFHdlRQLTVyc25QZHlua01HSzN6RElfb3JuQnc3R3gwbkI?oc=5",
+   "fecha": "2026-11-27T09:05:53-05:00"
   },
   {
    "titulo": "Comienzan inscripciones para el concurso docente: CNSC habilita más de 2 mil vacantes de empleo para profesores en este 2026",
@@ -49,6 +55,18 @@
    "fuente": "RED+ Noticias",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZndoTVVoS2JoTHByWU02NkNNVGdCMklmQWxpOTVOcV93SExXUFFfREgxcVBjRWw0dnREWTRUWGE5c2pLUlJ3d1ZxdlFJQmEzZ3phVjVwZGRPVS1OZTFFWmxKazItVUpyMnZmbExoVkVQVnRJY2hxdjV2Ylo2SDFYTk4wU2xySTBhSnhNdFdhaHMxRUhkX3pHR3RMUjZ4aElJLTYwQWZVd2xGNHl6aVlONk5ESVo0c1BLY2hzSW1ORFZGclozbnRpR2F1S1RFWExHc0ZPdGJvM1ZLRFdiVXg5SnYwcnpLMjNXQm04aWcxMVZVNUI1M3d4M0JKZlp3RDJ1OTVscDNWcTFfZHVFeGc?oc=5",
    "fecha": "2026-10-22T02:00:00-05:00"
+  },
+  {
+   "titulo": "Comisión Nacional del Servicio Civil abre ofertas de empleo para profesores: así puede aplicar",
+   "fuente": "La FM",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnlFVURpQ1h6WmxVSGFvTWNpTjJFcUE0NUlnQzFlYW13MVluUDVrVG82RTg2aVMwdWdKZzVMZkdBYlV0cnUxa2J1SkpWV3RWa3plOEFfLWJhaXJDay1IUk96ZDJ1M29nTDk1ZUE3dUtYSlVtX0o5aU1uY0Y2YW9YXzFDWFZhTWJGbFpaYzVRRlFOM2t6Y05UOHZGRzhkNkNNQWRqUVBicHNWQUN6LUVYamplLS1Dd9IBtgFBVV95cUxPaUh0NmtfcGk0NUhfQWRBWEZVUWh6cFlhYnBWZjhlOW9wWGZvZFM3YXRGOHNfb2IwOWx0TUk1X1VSRko4aTJXQVFOQUhuU0NmT2VHb3hQWl9DY2lFdVJVWG9LNHAwZ2VZUzF1NTdPNWE0OERvSTNrS1MtTXhmbVdoQ1dLbUstNVN3Vk8yNFpRNTI5OFlBdGxkZ0ZZTXVxMHN1QkNieUU2d0d2a2NmdzNZTXR5SmhVQQ?oc=5",
+   "fecha": "2026-10-21T02:00:00-05:00"
+  },
+  {
+   "titulo": "Vacantes de empleo para profesores en Colombia: Comisión Nacional del Servicio Civil busca miles de trabajadores",
+   "fuente": "RED+ Noticias",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbTFYOXMzbllZc2dKU1FDVTMwaGJZdDFVTGQ1b2VSb0VTbE93TWlKT2pUbThBQUJMdFFvSDZZMWc0Z3ZRbHJpenFHSW1YQWtJekVfa25ZUkwtSlRMMktFS3FHcDZSbUFaR1FtVjFUS0IyWWlOdFhrZml6dGVyVUQ5TUVjcG9yU0pRV29MdmZYTW1IRERWVlNnWC1WMWVSenhrUWI3ak1wVTRZUWRNd3ZzdXp1N1ZRbDFLUWFxbThmOWVrOHpXMTBwSGxQY1BlT2F0Q090Z1kyU3VpR2JTaTVoLVlMZVl0ajFOQTVuajZlSkRSMk0?oc=5",
+   "fecha": "2026-10-21T02:00:00-05:00"
   },
   {
    "titulo": "Concurso docente 2026 tendrá más de 31.000 vacantes en Colombia",
