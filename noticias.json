@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-08T21:52-05:00",
- "hash": "dcc1d2909dc48a43800769e2c5523f0c9fef3b98",
+ "actualizado": "2026-12-09T10:47-05:00",
+ "hash": "a33fdb441ffb2e71bd473232610f1e7fc7fdf6f2",
  "noticias": [
   {
    "titulo": "CNSC abre vacantes docentes exclusivas para personas con discapacidad",
@@ -13,6 +13,18 @@
    "fuente": "Mas Colombia",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZkg4dFY1Y3lRRGVmaTFwUlVITjV0R3RqNEtnTTlMZEJSalBtUGh4U25HdVEzaVN1aXZNdlpEZG5JejFHdlRQLTVyc25QZHlua01HSzN6RElfb3JuQnc3R3gwbkI?oc=5",
    "fecha": "2026-11-27T09:05:53-05:00"
+  },
+  {
+   "titulo": "Convocatoria docente 2026: abren inscripciones para más de 3",
+   "fuente": "Diario del Cauca",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY1lEcm9wS1RqcVpma3VmeDdxeTNIM2JDV1JncHRvek52emxFTVczZVlic2Z1YlBYYkd0MkI0YWk1QzRoVXZUUXBrTHJtWXdlTDAweVZTZTd4M0FBUlZTTGtqbFQ5d2k1cGZST2JxWUIzeUN4aXFkZ21WRVlsWWMwX3VMYzFZYUhETGhsQVdTekJMQ3Q4Vm9LejlHaTFmZmVNR0FGcVc4Y3BWeEJESkhDSk1MZ1BtRUhFdEhYWlJsWVdCNzE5eTRv?oc=5",
+   "fecha": "2026-11-24T03:00:00-05:00"
+  },
+  {
+   "titulo": "Profesores celebran en Colombia: confirman fechas de nuevo pago en diciembre por su trabajo en colegios y universidades",
+   "fuente": "RED+ Noticias",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWE9RVG1YaV9yVldybFpHM052OEpmb0RUcnlqeHlWakJja3lwb3otdEZhMTV6U1k0aTh1R2FwbVR0UjR0MjNKa3N2empWYVFSRmpVSUZjX1dEckNyUGN0RHZMNFJDVzR5NkdiTlJFcXVqel8yUXZiajBpMERkcmVNQmp0OTgyNnBrRlpuWjlvNTJQRXJBd1JuMUU1S3YtZGZlcTBBRVBmZ0dvdVNOVzVMN05uUm5Bb09GWWI4OXBoMWJ3Sm9ZOWZheXdlZ2ZQS0FZb2o3V3NfVmNLUVBMMEQyTFpRc3d3ekpjUmQw?oc=5",
+   "fecha": "2026-11-21T03:00:00-05:00"
   },
   {
    "titulo": "Comienzan inscripciones para el concurso docente: CNSC habilita más de 2 mil vacantes de empleo para profesores en este 2026",
@@ -63,12 +75,6 @@
    "fecha": "2026-10-22T02:00:00-05:00"
   },
   {
-   "titulo": "Comisión Nacional del Servicio Civil abre ofertas de empleo para profesores: así puede aplicar",
-   "fuente": "La FM",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnlFVURpQ1h6WmxVSGFvTWNpTjJFcUE0NUlnQzFlYW13MVluUDVrVG82RTg2aVMwdWdKZzVMZkdBYlV0cnUxa2J1SkpWV3RWa3plOEFfLWJhaXJDay1IUk96ZDJ1M29nTDk1ZUE3dUtYSlVtX0o5aU1uY0Y2YW9YXzFDWFZhTWJGbFpaYzVRRlFOM2t6Y05UOHZGRzhkNkNNQWRqUVBicHNWQUN6LUVYamplLS1Dd9IBtgFBVV95cUxPaUh0NmtfcGk0NUhfQWRBWEZVUWh6cFlhYnBWZjhlOW9wWGZvZFM3YXRGOHNfb2IwOWx0TUk1X1VSRko4aTJXQVFOQUhuU0NmT2VHb3hQWl9DY2lFdVJVWG9LNHAwZ2VZUzF1NTdPNWE0OERvSTNrS1MtTXhmbVdoQ1dLbUstNVN3Vk8yNFpRNTI5OFlBdGxkZ0ZZTXVxMHN1QkNieUU2d0d2a2NmdzNZTXR5SmhVQQ?oc=5",
-   "fecha": "2026-10-21T02:00:00-05:00"
-  },
-  {
    "titulo": "Vacantes de empleo para profesores en Colombia: Comisión Nacional del Servicio Civil busca miles de trabajadores",
    "fuente": "RED+ Noticias",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbTFYOXMzbllZc2dKU1FDVTMwaGJZdDFVTGQ1b2VSb0VTbE93TWlKT2pUbThBQUJMdFFvSDZZMWc0Z3ZRbHJpenFHSW1YQWtJekVfa25ZUkwtSlRMMktFS3FHcDZSbUFaR1FtVjFUS0IyWWlOdFhrZml6dGVyVUQ5TUVjcG9yU0pRV29MdmZYTW1IRERWVlNnWC1WMWVSenhrUWI3ak1wVTRZUWRNd3ZzdXp1N1ZRbDFLUWFxbThmOWVrOHpXMTBwSGxQY1BlT2F0Q090Z1kyU3VpR2JTaTVoLVlMZVl0ajFOQTVuajZlSkRSMk0?oc=5",
@@ -91,18 +97,6 @@
    "fuente": "Valora Analitik",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPanZlRXhRQk1XMjVwSTAzdVZ2Vlk2bW5YaDZtV3FIYlpHY3dKbmlhWFloZFQwdFRpU0R1a0ZzMWNnSk5pdVZZQk1BVUxxZHZ4b2dhWTVJa1k2dlFTX0lIamI0c0ZZRlpQMXcyWGtzTncydDJFeXdxaGFCS3QtSDVHd19jYUJTSTVUakg4UWNFQ1lWMGZwRjFPTXhGc1Vxc0hUU3h0OXJzcEhMd2FGWUxvY9IBtgFBVV95cUxOUGJCZm9xMVZPeGdNaG5YYUFYZlBwMFFQaHFIRlJ5UWdveUM1M3h0RU96RllHanM2QXBncEt5a1NyOTJYdEJUVWU5OXpMcVNPMFMyOUVMem1ycmpQZ1hVa2plTjVLYy1sdFBSaDRrelhXb3NxOG0zbWFzXzhKU291eERjelVBTU4ycy1RaGxnWWRtYWxYbVcwdFZyYWxYeXIxRnFDdDRiMnlyNDB2YmNoMkNMNzVWdw?oc=5",
    "fecha": "2026-10-13T02:00:00-05:00"
-  },
-  {
-   "titulo": "El concurso docente más grande del país se corre a 2027: inscripciones serán entre enero y febrero",
-   "fuente": "IFM Noticias",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ1VINU4xSmRSNUVRcFJqMkRLdGZNZ2V6eVRKOUx2eGRNemxTbFdIa3UxaGE0dXkxdHEyVVI1eTRrazZmYXFYb01oV0VhOXR3S3FkM29vMVRKbDZsaDFEQWd4azVFTjdUREVvd0dDY1VIOWJfZUlKWDJkZDFCNnhpY0dsd3hJb1RLSlkzT2x3WVZRdmJVZ1ZQNGVWQnlnTVhsQkp1ZVJzOE5wOUk1cHdpQ1NDSDkzUQ?oc=5",
-   "fecha": "2026-10-11T02:00:00-05:00"
-  },
-  {
-   "titulo": "¿Se debe inscribir en SIMO para aplicar al concurso docente 2026? Prepárese para participar",
-   "fuente": "Caracol Radio",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2NETUx5ZEp3dThHSHEyUVhBOXNWZG9oRm4tcHJoXy1TQzdwOGRqOUpaNFZMakF2M1BvYWNsZ2FGdVNpMzJLWXNlZmIxMmg4MGw2WVlBWFJuUzNBN2NNOHZmS2RZY0JDRVRBTDNoVjU4Z2V1T3RfUUxHRks3RmZ6UFkzSmxtbkw4b1hrYkMtSl8wd1lZQnd4Snp3V01jRkp6OC1lY2hsNUVBVk9EaGpNRnppSUdjbG93VnB4cjZYOFhJQdIB1gFBVV95cUxNR2NEbGc1bGJsQnZIbm1SX1Fza05rUFFpWTBDSExjcF9ReUotdFU5U1BjSmQzWnZubTJ0RThWay00aDRBMkRNRmZHRlpKRkhYVE5oVG9heDVRSTNMNFdCQ3JkWU9NbVhLTzhKc1RCYm9mdnJ4OUxKZmJkWV9UVlZfYlJTa3NoQ2NIcWFSNHZ0dTk2dUkzNEdGYVI1MDNaWU9tdXFucVZZNUEwU0xnNmdfTDdwVFVlMHRneE4zdjVSOXRZWnhnRmJUUUF2ZFRsbUxDcFU2V2ZR?oc=5",
-   "fecha": "2026-10-10T02:00:00-05:00"
   }
  ]
 }
