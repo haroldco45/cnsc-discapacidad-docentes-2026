@@ -1,12 +1,18 @@
 {
- "actualizado": "2026-12-11T07:11-05:00",
- "hash": "170ac60173ac226d06572f9b2bad27ff9038eeb1",
+ "actualizado": "2026-12-12T00:59-05:00",
+ "hash": "fed66bd448d1df5e3134a7df23bf61ba3799bbb7",
  "noticias": [
   {
    "titulo": "CNSC abre vacantes docentes exclusivas para personas con discapacidad",
    "fuente": "Soacha Ilustrada",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5uRnNOdHZUSms1dmk3WHl1TjY5dWIxajBkN1BWa19nWmM4QzU3NHJkaHBZQUJmQzhmQUtZM1IwZ2xObzNmdFhicEVB?oc=5",
    "fecha": "2026-12-07T00:38:24-05:00"
+  },
+  {
+   "titulo": "MinEducación cambia el concurso docente: el Saber Pro sale de los criterios obligatorios y entra la experiencia rural",
+   "fuente": "Mas Colombia",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZkg4dFY1Y3lRRGVmaTFwUlVITjV0R3RqNEtnTTlMZEJSalBtUGh4U25HdVEzaVN1aXZNdlpEZG5JejFHdlRQLTVyc25QZHlua01HSzN6RElfb3JuQnc3R3gwbkI?oc=5",
+   "fecha": "2026-11-27T09:05:53-05:00"
   },
   {
    "titulo": "Convocatoria docente 2026: abren inscripciones para más de 3",
@@ -45,15 +51,15 @@
    "fecha": "2026-10-22T02:00:00-05:00"
   },
   {
-   "titulo": "Aprobaron el concurso docente 2026 y aumentaron las vacantes a más de 30 mil: Lo último de la CNSC",
-   "fuente": "Caracol Radio",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVnhhVjY1NXhCby1DUVZqVzFRcTFQN0pEM0tUVVprWThlSlNmQWd3N1pwSUloUG5PTEdnYWdiYk9DTWJFQU5Nb2otQkV2UFk4YXpKbXJSRXZRVENqcmcxZGhQVGNoM3ZmdDJwSTZPd3I5TEpvdFc5QTg2LThpVXVXWXZTVHo0eGNOYjBBMUdndlhoaUhVV19QVC15WmcwSGFaalp3ODRCby0zLVhQaDlYZ1g0TjdCbTl1WTdkcVpDUXpBN2dTVUtEWk53S0vSAeABQVVfeXFMTjltLXBfYnl0UlBwNmZxc3JwZFV0Zzd3c2VtbnpRS3JnejcwQ19TTGxvUDk2LVg3VG14MlZGSXlNODdIV01PWmxqZXpYdUNtQW5SQUxKSjR5dnNCTldaQkVfTUpuS18xbmxGMk1NbXNkNVpyVE95Tm0wbF9RUDQ4OFg0TG04WnFLdGt6ZW9oQnFCTTBQakNRQXo5LUNsSGI4d3psSW9uMUdhWEJ2X25MNFU1N2RISUI0NzVFNlpVOVJuSW5TMEhkZGlPTElqU3J6enlzbnJFbk4yMG0xbDJYNC0?oc=5",
-   "fecha": "2026-10-22T02:00:00-05:00"
-  },
-  {
    "titulo": "CNSC hace oficiales las fechas para concurso docente: anuncia inscripciones para aplicar a las 30.000 vacantes de empleo en colegios",
    "fuente": "RED+ Noticias",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZndoTVVoS2JoTHByWU02NkNNVGdCMklmQWxpOTVOcV93SExXUFFfREgxcVBjRWw0dnREWTRUWGE5c2pLUlJ3d1ZxdlFJQmEzZ3phVjVwZGRPVS1OZTFFWmxKazItVUpyMnZmbExoVkVQVnRJY2hxdjV2Ylo2SDFYTk4wU2xySTBhSnhNdFdhaHMxRUhkX3pHR3RMUjZ4aElJLTYwQWZVd2xGNHl6aVlONk5ESVo0c1BLY2hzSW1ORFZGclozbnRpR2F1S1RFWExHc0ZPdGJvM1ZLRFdiVXg5SnYwcnpLMjNXQm04aWcxMVZVNUI1M3d4M0JKZlp3RDJ1OTVscDNWcTFfZHVFeGc?oc=5",
+   "fecha": "2026-10-22T02:00:00-05:00"
+  },
+  {
+   "titulo": "Aprobaron el concurso docente 2026 y aumentaron las vacantes a más de 30 mil: Lo último de la CNSC",
+   "fuente": "Caracol Radio",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVnhhVjY1NXhCby1DUVZqVzFRcTFQN0pEM0tUVVprWThlSlNmQWd3N1pwSUloUG5PTEdnYWdiYk9DTWJFQU5Nb2otQkV2UFk4YXpKbXJSRXZRVENqcmcxZGhQVGNoM3ZmdDJwSTZPd3I5TEpvdFc5QTg2LThpVXVXWXZTVHo0eGNOYjBBMUdndlhoaUhVV19QVC15WmcwSGFaalp3ODRCby0zLVhQaDlYZ1g0TjdCbTl1WTdkcVpDUXpBN2dTVUtEWk53S0vSAeABQVVfeXFMTjltLXBfYnl0UlBwNmZxc3JwZFV0Zzd3c2VtbnpRS3JnejcwQ19TTGxvUDk2LVg3VG14MlZGSXlNODdIV01PWmxqZXpYdUNtQW5SQUxKSjR5dnNCTldaQkVfTUpuS18xbmxGMk1NbXNkNVpyVE95Tm0wbF9RUDQ4OFg0TG04WnFLdGt6ZW9oQnFCTTBQakNRQXo5LUNsSGI4d3psSW9uMUdhWEJ2X25MNFU1N2RISUI0NzVFNlpVOVJuSW5TMEhkZGlPTElqU3J6enlzbnJFbk4yMG0xbDJYNC0?oc=5",
    "fecha": "2026-10-22T02:00:00-05:00"
   },
   {
